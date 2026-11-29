@@ -22,3 +22,21 @@ readingButton.addEventListener("click", function () {
 
   type.setAttribute("href", readingMode ? "type.css" : "reading.css");
 })
+
+const filter = document.querySelector(".project-filter");
+const projects = document.querySelectorAll(".project");
+
+filter.addEventListener("change", function () {
+  const chosen = [];
+
+  filter.querySelectorAll("input:checked").forEach(function (box) {
+    chosen.push(box.value);
+  }); 
+
+  projects.forEach(function (project) {
+    const show = chosen.length === 0 || chosen.includes("all") || chosen.includes(project.dataset.category);
+
+    project.hidden = !show;
+   });
+
+  });
