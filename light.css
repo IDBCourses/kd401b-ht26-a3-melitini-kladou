@@ -131,6 +131,10 @@ body {
 }
 
 /* Contact Form */
+.form-group {
+    gap: 8px;
+}
+
 form
 .form-group {
     display:flex;
@@ -141,9 +145,7 @@ form {
     gap: 24px;
 }
 
-.form-group {
-    gap: 8px;
-}
+
 
 input, 
 textarea {
@@ -158,37 +160,6 @@ button[type="submit"] {
 }
 
 .project-filter {
-    border: none;
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.project-filter input[type="checkbox"] {
-    position: absolute;
-    opacity: 0;
-}
-
-.project-filter label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 16px;
-    border: 1px solid var(--color-primary-300);
-    border-radius: 999px;
-    cursor: pointer;
-    transition: 0.2s;
-    border-width: 4px;
-    font-weight: 700;
-}
-
-.project-filter input[type="checkbox"]:checked + label {
-    background-color: var(--color-primary-300);
-    color: var(--color-neutral-90);
-    content: ""
-}
-
-.project-filter {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
@@ -196,6 +167,8 @@ button[type="submit"] {
     padding: 0;
     margin: 24px 0;
 }
+
+
 
 .project-filter input[type="checkbox"] {
     position: absolute;
@@ -206,6 +179,30 @@ button[type="submit"] {
     outline: 2px solid currentColor;
     outline-offset: 2px;
 }
+
+
+.project-filter label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border: 1px solid var(--color-primary-300);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: 0.2s;
+    
+}
+
+.project-filter input[type="checkbox"]:checked + label {
+    background-color: var(--color-primary-300);
+    color: var(--color-neutral-90);
+    border-width: 4px;
+    font-weight: 700;
+}
+
+
+
+
 
 
 
