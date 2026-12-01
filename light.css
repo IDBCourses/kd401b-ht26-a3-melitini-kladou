@@ -175,12 +175,6 @@ button[type="submit"] {
     opacity: 0;
 }
 
-.project-filter input:focus + label {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-}
-
-
 .project-filter label {
     display: inline-flex;
     align-items: center;
@@ -192,6 +186,13 @@ button[type="submit"] {
     transition: 0.2s;
     
 }
+
+.project-filter input:focus + label {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+
 
 .project-filter input[type="checkbox"]:checked + label {
     background-color: var(--color-primary-300);
