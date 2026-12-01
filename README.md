@@ -1,6 +1,6 @@
 # Lighthouse report
 
-Generated 2026-11-29 17:52 UTC from commit `9fd879a`.
+Generated 2026-12-01 10:25 UTC from commit `452b4ac`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ For full explanations and advice, download **lighthouse-html-reports** from the 
 
 - **First Contentful Paint** (2.1 s)
 - **Browser errors were logged to the console**
-- **Eliminate render-blocking resources** (Est savings of 1,330 ms)
+- **Eliminate render-blocking resources** (Est savings of 1,110 ms)
 - **Document does not have a meta description**
 - **Network dependency tree**
 - **Render blocking requests**
